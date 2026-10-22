@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "name": "我的第一个 MOD",
+  "version": "0.1.0",
+  "compatibility": {
+    "apk_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+    "package": "com.easytech.wc3.chn",
+    "version_name": "1.10.6",
+    "version_code": 29
+  },
+  "operations": [
+    {
+      "type": "text_set",
+      "path": "assets/stringtable_cn.ini",
+      "expected_sha256": "7c0b97de16ea1a1dadd938a0b9cc07b6dd6e1079bb35fd6785416f9de218ff5a",
+      "key": "text5_main_conquest",
+      "expected": "征服世界",
+      "value": "MOD 征服世界"
+    },
+    {
+      "type": "text_set",
+      "path": "assets/stringtable_en.ini",
+      "expected_sha256": "b091b8dc28b777c1d810e3cb0daee7effb62934d8767162e51556adadb1ee2a2",
+      "key": "text5_main_conquest",
+      "expected": "Conquer World",
+      "value": "MOD Conquer World"
+    }
+  ]
+}

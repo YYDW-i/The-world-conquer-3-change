@@ -1,0 +1,25 @@
+# 原版与全部版权资源只保留在本机
+*.apk
+*.aab
+original/
+workspace/
+output/
+tools/
+research/upstream/
+mods/*/assets/*
+!mods/*/assets/.gitkeep
+*.jks
+*.keystore
+*.pem
+*.pk8
+*.p12
+*.pfx
+*.key
+*.idsig
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.wc3-local.json
+hs_err_pid*.log
+replay_pid*.log

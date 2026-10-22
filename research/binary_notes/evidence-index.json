@@ -1,0 +1,263 @@
+{
+  "original_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+  "verified_writable_keys": {
+    "btn5_cancel": [
+      {
+        "path": "assets/layout_15x9.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_16x9.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_18x9.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_39x18.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_pad11.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_pad12.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_pad_16x10.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_pad_16x9.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_pad_4x3.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_padmini6.xml",
+        "reference_count": 7
+      },
+      {
+        "path": "assets/layout_x.xml",
+        "reference_count": 7
+      }
+    ],
+    "btn5_config": [
+      {
+        "path": "assets/layout_15x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_18x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_39x18.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad11.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad12.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x10.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_4x3.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_padmini6.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_x.xml",
+        "reference_count": 1
+      }
+    ],
+    "btn5_confirm": [
+      {
+        "path": "assets/layout_15x9.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_16x9.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_18x9.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_39x18.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_pad11.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_pad12.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_pad_16x10.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_pad_16x9.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_pad_4x3.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_padmini6.xml",
+        "reference_count": 11
+      },
+      {
+        "path": "assets/layout_x.xml",
+        "reference_count": 11
+      }
+    ],
+    "text5_main_career": [
+      {
+        "path": "assets/layout_15x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_18x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_39x18.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad11.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad12.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x10.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_4x3.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_padmini6.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_x.xml",
+        "reference_count": 1
+      }
+    ],
+    "text5_main_conquest": [
+      {
+        "path": "assets/layout_15x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_18x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_39x18.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad11.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad12.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x10.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_16x9.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_pad_4x3.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_padmini6.xml",
+        "reference_count": 1
+      },
+      {
+        "path": "assets/layout_x.xml",
+        "reference_count": 1
+      }
+    ]
+  },
+  "world": {
+    "magic": "YSAE",
+    "version_word": 1,
+    "width_word": 134,
+    "height_word": 48,
+    "record_count": 6432,
+    "stride": 12,
+    "length_equation_valid": true,
+    "semantic_status": "结构一致性已验证；地形语义、地理坐标和排列方向研究中"
+  },
+  "btl": {
+    "version_offset": 0,
+    "type": "uint32 little-endian",
+    "observed_value": 3,
+    "sample_count": 297,
+    "write_supported": false
+  },
+  "opaque_json": {
+    "sample_count": 37,
+    "length_equation_match_count": 37,
+    "encryption_algorithm": "未确认",
+    "write_supported": false
+  },
+  "warnings": [
+    "城市语言键后缀不是已确认的BTL城市ID",
+    "world记录的列/行只是文件顺序分组",
+    "两个未发现布局直接引用的文本键已从白名单移除"
+  ]
+}

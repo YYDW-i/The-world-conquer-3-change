@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "原版内容重签名对照",
+  "version": "0.1.0",
+  "compatibility": {
+    "apk_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+    "package": "com.easytech.wc3.chn",
+    "version_name": "1.10.6",
+    "version_code": 29
+  },
+  "operations": []
+}

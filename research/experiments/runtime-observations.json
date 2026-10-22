@@ -1,0 +1,32 @@
+{
+  "date_local": "2026-10-22",
+  "timezone": "Asia/Shanghai",
+  "apk_sha256": "65e9e95a429389230a9770a80a3dcf227c73c58da39f8f31c5ffd3598dfb9a7c",
+  "original_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+  "test_instance": "WC3-Mod-Test",
+  "serial_at_test": "emulator-5556",
+  "android_release": "14",
+  "menu_mod_runtime_verified": true,
+  "method": "助手读取实际截图，并核对设备内APK哈希；不依赖进程存在判断画面成功",
+  "baseline_image": "output/screenshots/baseline-main.png",
+  "mod_image": "output/screenshots/mod-final-main.png",
+  "china_images": [
+    "output/screenshots/mod-map-east.png",
+    "output/screenshots/mod-map-china-east.png"
+  ],
+  "china_visible_city_labels": [
+    "乌鲁木齐",
+    "拉萨",
+    "重庆",
+    "武汉",
+    "北京",
+    "南京",
+    "上海"
+  ],
+  "china_runtime_verified_for_1939": true,
+  "all_years_verified": false,
+  "complete_global_coverage_verified": false,
+  "original_instance_overwritten": false,
+  "uninstall_or_data_clear_performed": false,
+  "known_failure": "早期主机内存不足与测试VM掉线；降低新建实例资源后重启恢复，未修改系统分页文件"
+}
