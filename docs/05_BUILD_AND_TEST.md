@@ -60,3 +60,10 @@ python scripts/editor.py --smoke-test
 运行时成功的判据是助手实际读取截图，看到菜单从“征服世界”变成“MOD 征服世界”，而不是仅依 `am start`、进程存在或安装返回 Success。见 `mod-after-start.png`。英文文本、PNG 替换及其他所有可编辑键未逐项做游戏内验证。
 
 还进行了同一测试实例的对照更新：先安装 `mods/baseline/mod.json` 生成的无游戏内容修改重签名 APK，截图 `baseline-main.png` 显示“征服世界”；再以相同测试证书更新回 MOD。此过程保留测试实例的数据，原有官方签名实例没有被覆盖。
+
+
+## 第三阶段补充（2026-10-23）
+
+前文14项是第一阶段历史结果。当前核心28项全部通过，三组GUI检查通过：`python scripts/gui_test.py`、`python scripts/gui_phase2_test.py`、`python scripts/gui_phase3_test.py`。实际HQ99、资源消费不减、999装备奖章、原版战场生产费用及关闭雷电后恢复证据见[第三阶段](11_ACCOUNT_AND_SAVES.md)。
+
+当前默认配置为 `mods/city_lab/mod.json`，签名APK为 `output/signed/city_lab.apk`。原生补丁仅针对哈希锁定的AArch64库，所有其他ABI、Manifest和DEX保持原样；当前差异共8个条目，逐一进入构建审计。

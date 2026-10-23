@@ -6,7 +6,7 @@
 - 未验证的 BTL/world 字段只读。禁止把 WC4/WC2 的字段或推断当成 WC3 已知布局。
 - 写入功能须绑定实际文件、字段证据与测试。保留未知字节，任何计划外 APK 内容差异必须报错。
 - 运行时成功必须有实际截图或明确运行证据。安装 Success 和进程存在不能代替画面验证。
-- ADB 必须明确选设备；不卸载、清数据、绕过内购/授权或解锁规则。原版与测试实例分开。
+- ADB 必须明确选设备；不卸载、清数据或绕过内购/授权。原版与测试实例分开。用户已明确授权离线 HQ 满级；其他付费、军校与关卡解锁仍不修改。
 - 命令从项目根目录执行；入口加载 scripts/_bootstrap.py，依赖在 tools/python。
 - 核心检查：python scripts/test.py；GUI 检查：python scripts/gui_test.py。变更后更新中文文档和日志。
 - 第二阶段已确认 BTL 116 字节头、116 字节国家记录、20 字节建筑记录及坐标映射；证据见 docs/10_PHASE2_CITY_RESOURCES.md。未知区段仍只读。
@@ -15,3 +15,7 @@
 - 第二阶段 GUI 检查：python scripts/gui_phase2_test.py。
 - 修改 BTL 时必须自动维护 ch_battle.bin 中对应摘要与目录摘要；不关闭原生检查。摘要目录外 BTL 不开放构建写入。
 - 第二阶段运行证据见 research/experiments/phase2-runtime.json；支持状态须区分已实测的生产/雇佣和仅静态验证的字段。
+- 第三阶段只开放哈希锁定的 AArch64 离线空路径修复与 HQ 四类资源设置/增减分支。禁止任意 SO 补丁；原签名检查、内购代码、Manifest/DEX 保持不变。
+- HQ 存档为真实 HeadquarterArgs Protobuf，封装和字段证据见 docs/11_ACCOUNT_AND_SAVES.md。仅改离线等级、资源、装备奖章；保留未知字段和商品/绑定状态。写回前完整备份、停止进程、检查属主与哈希后原子替换。
+- 默认 city_lab 使用原版战场资源和生产费用；账号资源保持上限不能与战场无限混淆。第三阶段 GUI 检查：python scripts/gui_phase3_test.py。
+- root 只在用户明确允许的独立测试实例临时使用，工作完成后关闭；程序不自动开启 root。

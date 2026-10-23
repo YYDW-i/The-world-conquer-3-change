@@ -1,4 +1,4 @@
-"""assets 最小差异重打包。Manifest、DEX、SO 和未知资源保持原内容。"""
+"""白名单最小差异重打包。Manifest、DEX 和未列入补丁的内容保持原样。"""
 from pathlib import Path
 import copy
 import re

@@ -1,0 +1,191 @@
+{
+  "phase": 3,
+  "date": "2026-10-23",
+  "language": "zh-CN",
+  "original_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+  "test_instance": {
+    "name": "WC3-Mod-Test",
+    "index": 1,
+    "selected_serial": "emulator-5556",
+    "android": "14",
+    "native_abi_observed": "arm64-v8a",
+    "root_final": "已关闭，完整重启后su返回inaccessible or not found",
+    "original_instance_0": "停止状态，未修改"
+  },
+  "build": {
+    "config": "mods/city_lab/mod.json",
+    "apk": "output/signed/city_lab.apk",
+    "apk_sha256": "f16fd73faf3fe612c34874e9d5101b6f553dd64aa8f675f02f863049e60ffbe7",
+    "same_hash_after_rebuild": true,
+    "changed_entries": [
+      "assets/ch_battle.bin",
+      "assets/conquest1001.btl",
+      "assets/stringtable_cn.ini",
+      "assets/stringtable_en.ini",
+      "assets/stringtable_ja.ini",
+      "assets/stringtable_ko.ini",
+      "assets/stringtable_tw.ini",
+      "lib/arm64-v8a/libeasytech.so"
+    ],
+    "other_contents_identical": true
+  },
+  "tests": {
+    "time_utc": "2026-10-23T10:45:19.937512+00:00",
+    "run": 28,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "scope": "单元测试 + 本机真实 APK 集成测试；不包含设备运行时断言"
+  },
+  "gui_checks": [
+    "python scripts/gui_test.py：通过",
+    "python scripts/gui_phase2_test.py：通过",
+    "python scripts/gui_phase3_test.py：通过"
+  ],
+  "observations": [
+    {
+      "feature": "离线HQ满级",
+      "result": "实际显示Lv99，原有等级槽位沿游戏规则开放"
+    },
+    {
+      "feature": "工业/能源不减",
+      "cost": {
+        "industry": 100,
+        "energy": 60
+      },
+      "result": "步兵从0升级Lv1成功，工业/能源仍9999999"
+    },
+    {
+      "feature": "科技/能源不减",
+      "cost": {
+        "energy": 80,
+        "tech": 60
+      },
+      "result": "装甲从0升级Lv1成功，科技/能源仍9999999"
+    },
+    {
+      "feature": "普通军校将领",
+      "general": "古德里安",
+      "price": 3350,
+      "currency": "勋章",
+      "result": "原价雇佣成功，余额仍999999，重启后HQ头像仍在"
+    },
+    {
+      "feature": "装备奖章",
+      "result": "游戏保存后的真实HQ解码55种数量全部999；画面确认步兵/装甲五档各999，重启后仍在"
+    },
+    {
+      "feature": "战场经济",
+      "initial": {
+        "money": 190,
+        "steel": 80,
+        "oil": 100
+      },
+      "unit": "突击步兵",
+      "cost": {
+        "money": 90,
+        "steel": 10
+      },
+      "after": {
+        "money": 100,
+        "steel": 70,
+        "oil": 100
+      },
+      "result": "实际生产成功并扣除战场资源"
+    },
+    {
+      "feature": "空军价格",
+      "result": "战斗机75金钱10石油、轰炸机100/20、空降兵150/40；钱不足项红色；未执行空袭"
+    },
+    {
+      "feature": "退出1939恢复",
+      "save_file": "conquest1001.sav",
+      "size": 34767,
+      "result": "退出后出现蓝色1939继续按钮，点击后同一部队/地图/余额恢复"
+    },
+    {
+      "feature": "退出雷电恢复",
+      "method": "Home正常保存，关闭临时root，quit实例1后launch实例1",
+      "result": "HQ99、将领、科技、奖章、1939单位与100/70/100余额均实际恢复"
+    }
+  ],
+  "storage_evidence": {
+    "before": "私有files目录无HQ或征服sav",
+    "after": "headquarter.sav/bak、settings.cfg、conquest1001.sav真实落盘",
+    "fix": "仅原保存基础路径为空时回退本应用files目录，原证书判断和付费路径原样保留"
+  },
+  "boundaries": [
+    "仅本机哈希锁定的AArch64库",
+    "在线绑定账号不开放修改",
+    "未改付费商品和关卡/军校解锁条件",
+    "战场费用/普通将领价格恢复原表",
+    "旧版本未写盘的进度无法恢复",
+    "截图、APK、存档与密钥仅本地保存"
+  ],
+  "screenshots": [
+    {
+      "path": "output/screenshots/phase3-after-emulator-restart-hq.png",
+      "sha256": "004eb032fb3ceb01a572a7aaba8919afe76971a197e0d44833878e018293b5f6"
+    },
+    {
+      "path": "output/screenshots/phase3-restart-tech.png",
+      "sha256": "accb13f6b4a9b9638772f95d93020de7c51e2e22cbb4cd5a1f75fdca34e643aa"
+    },
+    {
+      "path": "output/screenshots/phase3-restart-medals.png",
+      "sha256": "2404e366c049c74d79b935916e51589f1450dd3d9ce1c55cfefe89636d4153fb"
+    },
+    {
+      "path": "output/screenshots/phase3-general-cost.png",
+      "sha256": "76ec79f4da9d403284bd4c0ed903a192e19a10a92aab45fdd3b49fdda64f4c62"
+    },
+    {
+      "path": "output/screenshots/phase3-general-hired.png",
+      "sha256": "4187505d6897586c9e868938578d54a6a0078a75dbee09e7bfc7a0f633231134"
+    },
+    {
+      "path": "output/screenshots/phase3-upgrade-cost.png",
+      "sha256": "d4e389c7e1b82886813fcf7b92f7a7751e441cd62d42f573c1057425fd7b7cc3"
+    },
+    {
+      "path": "output/screenshots/phase3-upgrade-infinite.png",
+      "sha256": "2b4280e89cc63dbf67f028162059e1056573e5b9e90f5d7b433394093ccea767"
+    },
+    {
+      "path": "output/screenshots/phase3-tank-cost.png",
+      "sha256": "50f92ff156abc6dc4ce5c421739184dcbe9da6a67ac3b6aab7711351ddb29328"
+    },
+    {
+      "path": "output/screenshots/phase3-tank-infinite.png",
+      "sha256": "eee63a24120cc7f58c01b66cc3d7aa7815228be3d8d1fc1d09943fa2412c55ad"
+    },
+    {
+      "path": "output/screenshots/phase3-war-unit-cost.png",
+      "sha256": "e9e73f7dc0033587840296619299de3cbb26d05bdb5d951b46ce8ff4bbf6f0f8"
+    },
+    {
+      "path": "output/screenshots/phase3-war-paid-produced.png",
+      "sha256": "9fbd2bd59474d79ab82865cc081cb9dcb27bcb5a6d784f26f982a2620b169cd5"
+    },
+    {
+      "path": "output/screenshots/phase3-air-cost.png",
+      "sha256": "61ee2d846a2638700d1e72cfb1a3620074f61c386d83e58ce744cec47dd673ea"
+    },
+    {
+      "path": "output/screenshots/phase3-continue-entry.png",
+      "sha256": "bb6bfc075eb65bfa2903edfef761627a65f01dff5e973aeb0c2fcd249cd15809"
+    },
+    {
+      "path": "output/screenshots/phase3-1939-resumed.png",
+      "sha256": "509c90d9969c901f61131db25e6f71254005fe6c422966fd085bd7da44f87312"
+    },
+    {
+      "path": "output/screenshots/phase3-after-emulator-restart-1939.png",
+      "sha256": "1aa076f30ab33aa0641f9f6f760963ff6dadddf44c3762a209db6afbc35127db"
+    },
+    {
+      "path": "output/screenshots/editor-phase3-account.png",
+      "sha256": "737682b556a833c4eea6551f74f164f09ea82f77790fc181d8dc77177418547e"
+    }
+  ]
+}

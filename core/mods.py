@@ -9,6 +9,7 @@ from core.scenario import Scenario
 from core.formats import WorldGrid
 from core.settings import SettingsTable, original_table, recruitable_generals
 from core.integrity import BattleChecksums
+from core.native import NATIVE_PATH, apply_native
 
 
 def new_mod(destination, name="我的第一个 MOD"):
@@ -75,8 +76,8 @@ def apply_config(config_path):
             raise ValueError("补丁对象格式错误")
         name = op["path"]
         path = PurePosixPath(name)
-        if path.is_absolute() or ".." in path.parts or "\\" in name or ":" in name or not name.startswith("assets/"):
-            raise ValueError("补丁只能修改 assets 内的安全路径")
+        if path.is_absolute() or ".." in path.parts or "\\" in name or ":" in name or not (name.startswith("assets/") or name == NATIVE_PATH):
+            raise ValueError("补丁路径不在已验证范围")
         groups.setdefault(name, []).append(op)
     patches, details = {}, []
     with zipfile.ZipFile(lock["backup"]) as z:
@@ -88,7 +89,9 @@ def apply_config(config_path):
                 if op.get("expected_sha256") != sha256(original):
                     raise ValueError(f"资源 SHA-256 不匹配：{name}")
             edits = []
-            if all(op.get("type") in {"text_set", "city_label"} for op in operations):
+            if name == NATIVE_PATH:
+                output, edits = apply_native(original, operations)
+            elif all(op.get("type") in {"text_set", "city_label"} for op in operations):
                 if name not in LANGUAGE_PATHS:
                     raise ValueError("语言文件不在已验证范围")
                 keys = [op.get("key") if op["type"] == "text_set" else "city_cityname_" + str(op.get("name_id")) for op in operations]

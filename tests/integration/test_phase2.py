@@ -136,7 +136,7 @@ class Phase2Tests(unittest.TestCase):
         _, patches, _ = apply_config(ROOT / 'mods/city_lab/mod.json')
         scenario = Scenario(patches['assets/conquest1001.btl'])
         self.assertEqual(scenario.building(2744)['name_id'], 19001)
-        self.assertEqual(scenario.countries[21].oil, 9999)
+        self.assertEqual(scenario.countries[21], self.scenario.countries[21])
         for name, raw in patches.items():
             if name.startswith('assets/stringtable_'):
                 self.assertEqual(LanguageTable(raw).fields['city_cityname_19001'].value, 'MOD01')

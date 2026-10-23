@@ -81,6 +81,9 @@ class Studio(QMainWindow):
         from editor.scenario_panel import ScenarioPanel
         self.scenario_panel = ScenarioPanel(self)
         self.tabs.addTab(self.scenario_panel, "城市、地图与资源")
+        from editor.profile_panel import ProfilePanel
+        self.profile_panel = ProfilePanel(self)
+        self.tabs.addTab(self.profile_panel, "账号资源与存档")
         self.statusBar().showMessage("所有构建从经过 SHA-256 校验的原版备份开始")
         self.refresh()
 
@@ -129,8 +132,9 @@ class Studio(QMainWindow):
             ("项目管理", "基础功能可用", "新建、打开、复制、改名、保存、配置撤销/重做；Git 历史在仓库管理"),
             ("界面文本", "基础功能可用", "5 种语言的 5 个白名单键；简中征服标签已运行验证，其他键为静态验证"),
             ("PNG 资源", "基础功能可用", "预览、导出及同尺寸同模式非付费 PNG 替换；PVR/PKM 暂不编辑"),
-            ("地图与城市", "基础功能可用", "末页可选 9 个征服剧本，真实国家分区、城市点位；添加城市及修改已确认属性"),
-            ("战场资源", "基础功能可用", "所选国家新局初始金钱/钢铁/石油 0–9999；全局单位零成本；真正无限仍在研究"),
+            ("地图与城市", "基础功能可用", "城市地图页可选 9 个征服剧本，真实国家分区、城市点位；添加城市及修改已确认属性"),
+            ("战场资源", "基础功能可用", "默认原版有限资源与单位费用；仍可手动编辑新局初始值"),
+            ("账号与存档", "基础功能可用", "AArch64 离线存档路径修复、账号资源保持上限；离线 HQ99 与55种奖章各999，先备份再初始化"),
             ("普通将领", "基础功能可用", "普通军校招募勋章价格可调至 0；付费将领、军校与解锁条件不修改"),
             ("全局城市模板", "基础功能可用", "城市等级的产出与恢复参数可调，影响所有国家；军队部署和胜利条件仍只读"),
             ("APK 构建", "基础功能可用", "从原版重新生成、差异审计、zipalign、v1/v2/v3 签名及校验"),
@@ -317,7 +321,7 @@ class Studio(QMainWindow):
 
     def create_records(self):
         layout = self.page("地图记录 · 研究中")
-        notice = QLabel("实际 world.bin：134 × 48 = 6432 条记录，每条 12 字节。这里保留原始记录矩阵，颜色仅按 word0 取余。\n真实国家分区、城市坐标及添加操作在末页‘城市、地图与资源’。滚轮缩放，拖动平移，点击查看字节。")
+        notice = QLabel("实际 world.bin：134 × 48 = 6432 条记录，每条 12 字节。这里保留原始记录矩阵，颜色仅按 word0 取余。\n真实国家分区、城市坐标及添加操作在‘城市、地图与资源’页。滚轮缩放，拖动平移，点击查看字节。")
         notice.setWordWrap(True)
         layout.addWidget(notice)
         self.record_view = RecordView()
@@ -525,6 +529,8 @@ class Studio(QMainWindow):
         self.refresh_text()
         if hasattr(self, "scenario_panel"):
             self.scenario_panel.refresh()
+        if hasattr(self, "profile_panel"):
+            self.profile_panel.refresh()
 
     def closeEvent(self, event):
         if self.jobs:
