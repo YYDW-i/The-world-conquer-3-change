@@ -1,5 +1,7 @@
 # 制作下一个 MOD
 
+第二阶段的城市、国家初始资源、单位零成本和普通将领价格操作见 [城市与资源指南](10_PHASE2_CITY_RESOURCES.md)。双击启动脚本默认打开 city_lab 示例；以下 my_first_mod 为第一阶段文本示例。
+
 ## 使用界面
 
 ```powershell

@@ -9,4 +9,9 @@
 - ADB 必须明确选设备；不卸载、清数据、绕过内购/授权或解锁规则。原版与测试实例分开。
 - 命令从项目根目录执行；入口加载 scripts/_bootstrap.py，依赖在 tools/python。
 - 核心检查：python scripts/test.py；GUI 检查：python scripts/gui_test.py。变更后更新中文文档和日志。
-- 本工程当前地图预览是原始记录矩阵，没有已验证的地理语义。下一步聚焦 WC3 v3 城市坐标到真实画面的映射。
+- 第二阶段已确认 BTL 116 字节头、116 字节国家记录、20 字节建筑记录及坐标映射；证据见 docs/10_PHASE2_CITY_RESOURCES.md。未知区段仍只读。
+- 设置表封装常量仅从哈希锁定的本地 ELF 读取，不提交提取常量或解码后的版权表。普通将领必须排除商品表引用，不能修改军校/付费/解锁条件。
+- 9999 是战场资源上限，单位零成本是全局规则修改；不得将二者宣传为真正无限资源。
+- 第二阶段 GUI 检查：python scripts/gui_phase2_test.py。
+- 修改 BTL 时必须自动维护 ch_battle.bin 中对应摘要与目录摘要；不关闭原生检查。摘要目录外 BTL 不开放构建写入。
+- 第二阶段运行证据见 research/experiments/phase2-runtime.json；支持状态须区分已实测的生产/雇佣和仅静态验证的字段。

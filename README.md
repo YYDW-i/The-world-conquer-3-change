@@ -1,6 +1,6 @@
 # 世界征服者 3 · MOD 工作台
 
-本地 Windows / Python / PySide6 工程，基于本目录真实的 `wc3_1.10.6.apk`。第一里程碑已实现：修改主菜单文字，构建并签名 APK，安装到独立雷电实例，在游戏中实际看到 **MOD 征服世界**。
+本地 Windows / Python / PySide6 工程，基于本目录真实的 `wc3_1.10.6.apk`。第二阶段已加入地图添加城市、城市属性、国家初始资源、单位零成本和普通军校将领价格编辑。第一阶段菜单修改已在独立雷电实例实际验证。
 
 原版 APK 从未覆盖；根目录文件和 `original/` 备份均按 SHA-256 校验。代码不处理内购、授权绕过或联机安全机制。
 
@@ -10,13 +10,13 @@
 
 ```powershell
 Set-Location 'D:\The world conquer'
-python scripts/editor.py
+python scripts/editor.py --mod mods/city_lab/mod.json
 ```
 
 此电脑已将依赖安装到 `tools/python/`，脚本会自行加载，不需要修改 PATH。
 
 1. 在“项目与能力”复制当前 MOD 到新的文件夹，或新建一个空配置。
-2. 在“界面文本编辑”选择语言和键，编辑后点击“加入变更”。
+2. 进入最后的“城市、地图与资源”：选剧本、点击陆地空格，设置名称/城市等级/国家/工厂/机场，再添加城市；资源和普通将领在同页子标签中。
 3. 在“构建与模拟器”先校验，再构建、签名和验证。
 4. 检测设备，明确选择独立测试实例，再安装。界面不会自动卸载应用或清除存档。
 
@@ -30,9 +30,13 @@ python scripts/editor.py
 | 项目管理 | 新建、打开、复制、命名、保存、配置撤销/重做、恢复原值 |
 | 构建 | 从原版生成、计划外差异拒绝、zipalign、测试密钥、v1/v2/v3 签名校验 |
 | 雷电 | 设备选择、Android 信息、模拟器识别、证书冲突保护、安装、启动、日志、截图 |
-| 数据研究 | 297 个 BTL v3、9 个征服文件、语言标签、world.bin 原始记录矩阵 |
+| 地图与城市 | 9 个真实征服剧本、国家分区、城市点位；空地添加城市、名称/等级/归属/工厂/机场等属性 |
+| 资源 | 国家新局金钱/钢铁/石油 0–9999；全局单位招募与移动零成本 |
+| 普通将领 | 真实军校将领的勋章招募价格可调至 0，排除商品表引用的付费将领；保留解锁条件 |
+| 城市模板 | 全局城市等级的三种资源产出及恢复参数，影响 AI |
+| 格式研究 | 297 个 BTL 精确分段与无损回写；37 个设置表解码/校验/真实加密回写一致 |
 
-地图地形、国家归属、城市坐标、军队、将领和胜利条件尚未开放写入。记录矩阵只是二进制查看器，不能当作已经恢复的世界地图。真实运行时已见中国区域；完整全球覆盖、横向循环和全部年份的场景绑定仍需研究。
+当前新增页面按真实 BTL 国家归属、城市坐标和原生六边形比例绘制。旧“地图记录”页仍是原始记录检查器。地形写入、军队部署、外交和胜利条件继续研究。9999 是有限初始值；单位零成本也不涵盖所有消费，**真正无限资源尚未实现**。剧本修改须新开对应征服，不能直接改现有局存档。
 
 ## 命令行
 
@@ -45,9 +49,14 @@ python scripts/build.py --mod mods/my_first_mod/mod.json
 python scripts/install.py --list
 python scripts/test.py
 python scripts/gui_test.py
+python scripts/gui_phase2_test.py
+python scripts/scenarios.py
+python scripts/build.py --mod mods/city_lab/mod.json
 ```
 
-本次产物：`output/signed/my_first_mod.apk`。原版主菜单截图：`output/screenshots/original.png`；MOD 实际生效截图：`output/screenshots/mod-after-start.png`。所有这些文件只保存在本机，并排除在 Git 外。
+第二阶段产物：`output/signed/city_lab.apk`，演示配置 `mods/city_lab/mod.json`。在重庆东侧 `(64,20)` 添加 MOD01，并设置该国新局三种资源各 9999。GUI 截图为 `output/screenshots/editor-phase2-*.png`。这些图片与 APK 只保存在本机，排除在 Git 外。
+
+游戏内已实际确认新增城市及三级工厂/机场、初始资源9999、该城零成本生产步兵、普通军校克鲁格0勋章雇佣。示例含152名普通将领零价与全局单位零成本，可在界面分别恢复。23项核心检查和两组GUI交互检查通过，详细证据见第二阶段报告。
 
 首次在另一台电脑准备环境：
 
@@ -72,5 +81,6 @@ python scripts/editor.py
 - [故障排查](docs/07_TROUBLESHOOTING.md)
 - [开发日志](docs/08_DEVELOPMENT_LOG.md)
 - [第一里程碑交付报告](docs/09_MILESTONE_REPORT.md)
+- [第二阶段：城市、资源和普通将领操作及证据](docs/10_PHASE2_CITY_RESOURCES.md)
 
 `workspace/analysis/` 保存真实清单与结构化研究数据，`output/logs/` 保存机器执行结果。版权资源、原版、工具包、密钥和构建产物均不应上传到公共仓库。

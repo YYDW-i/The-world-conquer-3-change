@@ -1,0 +1,84 @@
+{
+  "date_local": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "original_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+  "mod_config": "mods/city_lab/mod.json",
+  "mod_config_sha256": "df8edfce76b8a4aa14c52e4cb6ac609af67a435fb5d7c386945456a0be2648c1",
+  "signed_apk_sha256": "d45a07edd5e6061866166fe5a81771c629625b57b1b7af2c41f21eacb2b3b5c0",
+  "test_instance": "WC3-Mod-Test",
+  "serial_at_test": "emulator-5556",
+  "android_release": "14",
+  "method": "助手实际读取截图，按正常游戏流程新开征服、生产单位及雇佣普通军校将领",
+  "city": {
+    "scenario": "conquest1001",
+    "tile": 2744,
+    "x": 64,
+    "y": 20,
+    "name": "MOD01",
+    "building_id": 10105,
+    "factory": 3,
+    "airport": 3,
+    "runtime_verified": true,
+    "screenshot": "output/screenshots/phase2-city-facilities.png"
+  },
+  "resources": {
+    "money": 9999,
+    "steel": 9999,
+    "oil": 9999,
+    "runtime_verified": true,
+    "screenshot": "output/screenshots/phase2-new-conquest.png"
+  },
+  "unit_production": {
+    "unit": "轻型步兵",
+    "city": "MOD01",
+    "produced": true,
+    "resources_after": [
+      9999,
+      9999,
+      9999
+    ],
+    "runtime_verified": true,
+    "screenshots": [
+      "output/screenshots/phase2-unit-produce-real.png",
+      "output/screenshots/phase2-zero-cost-produced.png"
+    ],
+    "movement_zero_cost_runtime_verified": false
+  },
+  "ordinary_recruitment": {
+    "id": 1120,
+    "name": "克鲁格",
+    "school_id": 1007,
+    "original_price": 410,
+    "modified_price": 0,
+    "medals_before": 500,
+    "medals_after": 500,
+    "hired": true,
+    "runtime_verified": true,
+    "screenshots": [
+      "output/screenshots/phase2-general-zero-price.png",
+      "output/screenshots/phase2-general-hire.png"
+    ]
+  },
+  "checksums": {
+    "original_catalog_entries_verified": 177,
+    "engine_validation_disabled": false,
+    "derived_catalog_updated": true
+  },
+  "tests": {
+    "core": 23,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 63.379,
+    "original_gui_passed": true,
+    "phase2_gui_passed": true,
+    "same_config_two_signed_builds_identical": true
+  },
+  "unknown_fields_preserved": true,
+  "all_years_runtime_verified": false,
+  "strict_infinite_resources_implemented": false,
+  "original_instance_overwritten": false,
+  "uninstall_or_data_clear_performed": false,
+  "paid_products_or_unlock_rules_modified": false,
+  "prior_failure": "早期只改 BTL 时选国地图显示城市，开战被原有摘要拒绝；确认并重算 ch_battle.bin 后正常进入战场",
+  "unresolved": "未实现所有消费路径下资源永不减少；尚未穷举所有年份、城市字段组合和长期存档"
+}

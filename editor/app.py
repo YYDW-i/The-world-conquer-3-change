@@ -53,12 +53,12 @@ class RecordView(QGraphicsView):
 
 
 class Studio(QMainWindow):
-    def __init__(self):
+    def __init__(self, mod_path=None):
         super().__init__()
         self.setWindowTitle("WC3 MOD 工作台 · 本地个人项目")
         self.resize(1220, 820)
         self.jobs = []
-        self.mod_path = ROOT / "mods/my_first_mod/mod.json"
+        self.mod_path = Path(mod_path).resolve() if mod_path else ROOT / "mods/my_first_mod/mod.json"
         self.history = History(read_json(self.mod_path))
         self.lock = verify_original()
         self.info = read_json(ROOT / "workspace/analysis/apk.json")
@@ -78,6 +78,9 @@ class Studio(QMainWindow):
         self.create_records()
         self.create_research()
         self.create_build_page()
+        from editor.scenario_panel import ScenarioPanel
+        self.scenario_panel = ScenarioPanel(self)
+        self.tabs.addTab(self.scenario_panel, "城市、地图与资源")
         self.statusBar().showMessage("所有构建从经过 SHA-256 校验的原版备份开始")
         self.refresh()
 
@@ -126,9 +129,10 @@ class Studio(QMainWindow):
             ("项目管理", "基础功能可用", "新建、打开、复制、改名、保存、配置撤销/重做；Git 历史在仓库管理"),
             ("界面文本", "基础功能可用", "5 种语言的 5 个白名单键；简中征服标签已运行验证，其他键为静态验证"),
             ("PNG 资源", "基础功能可用", "预览、导出及同尺寸同模式非付费 PNG 替换；PVR/PKM 暂不编辑"),
-            ("地图", "正在研究", "真实 world.bin 原始记录矩阵；没有已确认的地理坐标/地形编辑"),
-            ("国家 / 城市 / 军队 / 将领", "正在研究", "语言标签和原始资源可查看；数值映射未确认，不能写入"),
-            ("剧本", "正在研究", "297 个 BTL v3 文件、9 个征服剧本；年份标签可核对"),
+            ("地图与城市", "基础功能可用", "末页可选 9 个征服剧本，真实国家分区、城市点位；添加城市及修改已确认属性"),
+            ("战场资源", "基础功能可用", "所选国家新局初始金钱/钢铁/石油 0–9999；全局单位零成本；真正无限仍在研究"),
+            ("普通将领", "基础功能可用", "普通军校招募勋章价格可调至 0；付费将领、军校与解锁条件不修改"),
+            ("全局城市模板", "基础功能可用", "城市等级的产出与恢复参数可调，影响所有国家；军队部署和胜利条件仍只读"),
             ("APK 构建", "基础功能可用", "从原版重新生成、差异审计、zipalign、v1/v2/v3 签名及校验"),
             ("模拟器测试", "基础功能可用", "选择设备、状态检测、同证书安装、启动、日志和截图；游戏变化需检查证据"),
         ]
@@ -313,7 +317,7 @@ class Studio(QMainWindow):
 
     def create_records(self):
         layout = self.page("地图记录 · 研究中")
-        notice = QLabel("实际 world.bin：134 × 48 = 6432 条记录，每条 12 字节。下方为文件顺序矩阵，不是已恢复的地理地图。\n颜色仅按原始 word0 取余区分；国家边界、城市、军队、地理方向和横向循环均未确认。滚轮缩放，拖动平移，点击查看字节。")
+        notice = QLabel("实际 world.bin：134 × 48 = 6432 条记录，每条 12 字节。这里保留原始记录矩阵，颜色仅按 word0 取余。\n真实国家分区、城市坐标及添加操作在末页‘城市、地图与资源’。滚轮缩放，拖动平移，点击查看字节。")
         notice.setWordWrap(True)
         layout.addWidget(notice)
         self.record_view = RecordView()
@@ -344,7 +348,7 @@ class Studio(QMainWindow):
                 "china_and_east_asia_text_evidence": self.findings["china_and_east_asia_text_evidence"],
                 "map_definitions": self.findings["map_definitions"],
                 "map_resource_references": self.findings["map_resource_references"],
-                "limitations": "语言名称存在不能证明实际地图完整，BTL 与地理坐标仍未绑定。"}, ensure_ascii=False, indent=2))
+                "limitations": "城市坐标与归属已确认；未知字段和军队部署只读，全部年份及全球区域仍未逐一运行检查。"}, ensure_ascii=False, indent=2))
         years.currentIndexChanged.connect(show)
         show()
         layout.addWidget(details)
@@ -519,6 +523,8 @@ class Studio(QMainWindow):
         self.name.setText(self.history.current["name"])
         self.changes.setPlainText(json.dumps(self.history.current["operations"], ensure_ascii=False, indent=2))
         self.refresh_text()
+        if hasattr(self, "scenario_panel"):
+            self.scenario_panel.refresh()
 
     def closeEvent(self, event):
         if self.jobs:
@@ -532,7 +538,8 @@ def main():
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
     try:
-        window = Studio()
+        mod_path = sys.argv[sys.argv.index("--mod") + 1] if "--mod" in sys.argv else None
+        window = Studio(mod_path)
     except Exception as error:
         QMessageBox.critical(None, "初始化失败", f"请先运行 inspect.py 和 new_mod.py。\n{error}")
         return 1

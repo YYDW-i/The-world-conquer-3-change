@@ -1,0 +1,4481 @@
+{
+  "schema_version": 1,
+  "name": "第二阶段 · 中国新增城市与战场资源",
+  "version": "0.2.0",
+  "compatibility": {
+    "apk_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+    "package": "com.easytech.wc3.chn",
+    "version_name": "1.10.6",
+    "version_code": 29
+  },
+  "operations": [
+    {
+      "type": "text_set",
+      "path": "assets/stringtable_cn.ini",
+      "expected_sha256": "7c0b97de16ea1a1dadd938a0b9cc07b6dd6e1079bb35fd6785416f9de218ff5a",
+      "key": "text5_main_conquest",
+      "expected": "征服世界",
+      "value": "MOD 征服世界"
+    },
+    {
+      "type": "text_set",
+      "path": "assets/stringtable_en.ini",
+      "expected_sha256": "b091b8dc28b777c1d810e3cb0daee7effb62934d8767162e51556adadb1ee2a2",
+      "key": "text5_main_conquest",
+      "expected": "Conquer World",
+      "value": "MOD Conquer World"
+    },
+    {
+      "type": "city_add",
+      "tile": 2744,
+      "values": {
+        "name_id": 19001,
+        "building_id": 10105,
+        "style": 3,
+        "factory_level": 3,
+        "airport_level": 3,
+        "owner_index": 21
+      },
+      "path": "assets/conquest1001.btl",
+      "expected_sha256": "1d1095dfa0d9946756570fd586e6895697a80f01a83fe0a452106d871c43b262"
+    },
+    {
+      "type": "country_resources",
+      "country_index": 21,
+      "values": {
+        "money": 9999,
+        "steel": 9999,
+        "oil": 9999
+      },
+      "path": "assets/conquest1001.btl",
+      "expected_sha256": "1d1095dfa0d9946756570fd586e6895697a80f01a83fe0a452106d871c43b262"
+    },
+    {
+      "type": "city_label",
+      "path": "assets/stringtable_cn.ini",
+      "expected_sha256": "7c0b97de16ea1a1dadd938a0b9cc07b6dd6e1079bb35fd6785416f9de218ff5a",
+      "name_id": 19001,
+      "value": "MOD01"
+    },
+    {
+      "type": "city_label",
+      "path": "assets/stringtable_en.ini",
+      "expected_sha256": "b091b8dc28b777c1d810e3cb0daee7effb62934d8767162e51556adadb1ee2a2",
+      "name_id": 19001,
+      "value": "MOD01"
+    },
+    {
+      "type": "city_label",
+      "path": "assets/stringtable_ja.ini",
+      "expected_sha256": "0dc69031028fcc3d1051a7fbe28775f9d4d63f5c39a7877f4d81cf1a44b5c5f4",
+      "name_id": 19001,
+      "value": "MOD01"
+    },
+    {
+      "type": "city_label",
+      "path": "assets/stringtable_ko.ini",
+      "expected_sha256": "3ead48c9340c70b8e7c79642a0d20ead9b09ae4a3ca5f9f9353d03f4f45bc4e6",
+      "name_id": 19001,
+      "value": "MOD01"
+    },
+    {
+      "type": "city_label",
+      "path": "assets/stringtable_tw.ini",
+      "expected_sha256": "a2e36e7378ee1d8ab10bc7f26c7bcf2a87f95fdea95b77e51699a501e1ebfb52",
+      "name_id": 19001,
+      "value": "MOD01"
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1004,
+      "field": "CostMedals",
+      "expected": 3490,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1005,
+      "field": "CostMedals",
+      "expected": 3430,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1006,
+      "field": "CostMedals",
+      "expected": 3480,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1007,
+      "field": "CostMedals",
+      "expected": 3360,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1008,
+      "field": "CostMedals",
+      "expected": 3350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1009,
+      "field": "CostMedals",
+      "expected": 3300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1010,
+      "field": "CostMedals",
+      "expected": 3240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1011,
+      "field": "CostMedals",
+      "expected": 3110,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1012,
+      "field": "CostMedals",
+      "expected": 3090,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1013,
+      "field": "CostMedals",
+      "expected": 3100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1014,
+      "field": "CostMedals",
+      "expected": 3100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1015,
+      "field": "CostMedals",
+      "expected": 3040,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1016,
+      "field": "CostMedals",
+      "expected": 2270,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1017,
+      "field": "CostMedals",
+      "expected": 2240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1018,
+      "field": "CostMedals",
+      "expected": 2170,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1019,
+      "field": "CostMedals",
+      "expected": 2160,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1020,
+      "field": "CostMedals",
+      "expected": 2190,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1021,
+      "field": "CostMedals",
+      "expected": 2100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1022,
+      "field": "CostMedals",
+      "expected": 2080,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1023,
+      "field": "CostMedals",
+      "expected": 2080,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1024,
+      "field": "CostMedals",
+      "expected": 2060,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1025,
+      "field": "CostMedals",
+      "expected": 2040,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1026,
+      "field": "CostMedals",
+      "expected": 2060,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1027,
+      "field": "CostMedals",
+      "expected": 2000,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1028,
+      "field": "CostMedals",
+      "expected": 2030,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1029,
+      "field": "CostMedals",
+      "expected": 1930,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1030,
+      "field": "CostMedals",
+      "expected": 2030,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1031,
+      "field": "CostMedals",
+      "expected": 1960,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1032,
+      "field": "CostMedals",
+      "expected": 1870,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1033,
+      "field": "CostMedals",
+      "expected": 1850,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1034,
+      "field": "CostMedals",
+      "expected": 1890,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1035,
+      "field": "CostMedals",
+      "expected": 1810,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1036,
+      "field": "CostMedals",
+      "expected": 1810,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1037,
+      "field": "CostMedals",
+      "expected": 1860,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1038,
+      "field": "CostMedals",
+      "expected": 1790,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1039,
+      "field": "CostMedals",
+      "expected": 1760,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1040,
+      "field": "CostMedals",
+      "expected": 1710,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1041,
+      "field": "CostMedals",
+      "expected": 1700,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1042,
+      "field": "CostMedals",
+      "expected": 1680,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1043,
+      "field": "CostMedals",
+      "expected": 1630,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1044,
+      "field": "CostMedals",
+      "expected": 1620,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1045,
+      "field": "CostMedals",
+      "expected": 1620,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1046,
+      "field": "CostMedals",
+      "expected": 1250,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1047,
+      "field": "CostMedals",
+      "expected": 1220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1048,
+      "field": "CostMedals",
+      "expected": 1210,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1049,
+      "field": "CostMedals",
+      "expected": 1190,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1050,
+      "field": "CostMedals",
+      "expected": 1150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1051,
+      "field": "CostMedals",
+      "expected": 1120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1052,
+      "field": "CostMedals",
+      "expected": 1120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1053,
+      "field": "CostMedals",
+      "expected": 1120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1054,
+      "field": "CostMedals",
+      "expected": 1110,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1055,
+      "field": "CostMedals",
+      "expected": 1120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1056,
+      "field": "CostMedals",
+      "expected": 1070,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1057,
+      "field": "CostMedals",
+      "expected": 1060,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1058,
+      "field": "CostMedals",
+      "expected": 1060,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1059,
+      "field": "CostMedals",
+      "expected": 1050,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1060,
+      "field": "CostMedals",
+      "expected": 1040,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1061,
+      "field": "CostMedals",
+      "expected": 1020,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1062,
+      "field": "CostMedals",
+      "expected": 1010,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1063,
+      "field": "CostMedals",
+      "expected": 1010,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1064,
+      "field": "CostMedals",
+      "expected": 970,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1065,
+      "field": "CostMedals",
+      "expected": 970,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1066,
+      "field": "CostMedals",
+      "expected": 970,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1067,
+      "field": "CostMedals",
+      "expected": 950,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1068,
+      "field": "CostMedals",
+      "expected": 950,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1069,
+      "field": "CostMedals",
+      "expected": 940,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1070,
+      "field": "CostMedals",
+      "expected": 920,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1071,
+      "field": "CostMedals",
+      "expected": 890,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1072,
+      "field": "CostMedals",
+      "expected": 870,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1073,
+      "field": "CostMedals",
+      "expected": 870,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1074,
+      "field": "CostMedals",
+      "expected": 860,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1075,
+      "field": "CostMedals",
+      "expected": 860,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1076,
+      "field": "CostMedals",
+      "expected": 860,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1077,
+      "field": "CostMedals",
+      "expected": 830,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1078,
+      "field": "CostMedals",
+      "expected": 840,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1079,
+      "field": "CostMedals",
+      "expected": 820,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1080,
+      "field": "CostMedals",
+      "expected": 810,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1081,
+      "field": "CostMedals",
+      "expected": 800,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1082,
+      "field": "CostMedals",
+      "expected": 800,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1083,
+      "field": "CostMedals",
+      "expected": 790,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1084,
+      "field": "CostMedals",
+      "expected": 780,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1085,
+      "field": "CostMedals",
+      "expected": 760,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1086,
+      "field": "CostMedals",
+      "expected": 610,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1087,
+      "field": "CostMedals",
+      "expected": 580,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1088,
+      "field": "CostMedals",
+      "expected": 570,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1089,
+      "field": "CostMedals",
+      "expected": 570,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1090,
+      "field": "CostMedals",
+      "expected": 570,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1091,
+      "field": "CostMedals",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1092,
+      "field": "CostMedals",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1093,
+      "field": "CostMedals",
+      "expected": 540,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1094,
+      "field": "CostMedals",
+      "expected": 530,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1095,
+      "field": "CostMedals",
+      "expected": 530,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1096,
+      "field": "CostMedals",
+      "expected": 520,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1097,
+      "field": "CostMedals",
+      "expected": 520,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1098,
+      "field": "CostMedals",
+      "expected": 520,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1099,
+      "field": "CostMedals",
+      "expected": 520,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1100,
+      "field": "CostMedals",
+      "expected": 490,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1101,
+      "field": "CostMedals",
+      "expected": 490,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1102,
+      "field": "CostMedals",
+      "expected": 480,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1103,
+      "field": "CostMedals",
+      "expected": 480,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1104,
+      "field": "CostMedals",
+      "expected": 470,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1105,
+      "field": "CostMedals",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1106,
+      "field": "CostMedals",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1107,
+      "field": "CostMedals",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1108,
+      "field": "CostMedals",
+      "expected": 450,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1109,
+      "field": "CostMedals",
+      "expected": 450,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1110,
+      "field": "CostMedals",
+      "expected": 440,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1111,
+      "field": "CostMedals",
+      "expected": 440,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1112,
+      "field": "CostMedals",
+      "expected": 440,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1113,
+      "field": "CostMedals",
+      "expected": 440,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1114,
+      "field": "CostMedals",
+      "expected": 440,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1115,
+      "field": "CostMedals",
+      "expected": 430,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1116,
+      "field": "CostMedals",
+      "expected": 430,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1117,
+      "field": "CostMedals",
+      "expected": 420,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1118,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1119,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1120,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1121,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1122,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1123,
+      "field": "CostMedals",
+      "expected": 410,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1124,
+      "field": "CostMedals",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1125,
+      "field": "CostMedals",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1126,
+      "field": "CostMedals",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1127,
+      "field": "CostMedals",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1128,
+      "field": "CostMedals",
+      "expected": 290,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1129,
+      "field": "CostMedals",
+      "expected": 290,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1130,
+      "field": "CostMedals",
+      "expected": 290,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1131,
+      "field": "CostMedals",
+      "expected": 290,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1132,
+      "field": "CostMedals",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1133,
+      "field": "CostMedals",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1134,
+      "field": "CostMedals",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1135,
+      "field": "CostMedals",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1136,
+      "field": "CostMedals",
+      "expected": 270,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1137,
+      "field": "CostMedals",
+      "expected": 260,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1138,
+      "field": "CostMedals",
+      "expected": 260,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1139,
+      "field": "CostMedals",
+      "expected": 250,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1140,
+      "field": "CostMedals",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1141,
+      "field": "CostMedals",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1142,
+      "field": "CostMedals",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1143,
+      "field": "CostMedals",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1144,
+      "field": "CostMedals",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1145,
+      "field": "CostMedals",
+      "expected": 230,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1146,
+      "field": "CostMedals",
+      "expected": 230,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1147,
+      "field": "CostMedals",
+      "expected": 230,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1148,
+      "field": "CostMedals",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1149,
+      "field": "CostMedals",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1150,
+      "field": "CostMedals",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1151,
+      "field": "CostMedals",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1152,
+      "field": "CostMedals",
+      "expected": 190,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1153,
+      "field": "CostMedals",
+      "expected": 190,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1154,
+      "field": "CostMedals",
+      "expected": 190,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/CommanderSettings.json",
+      "expected_sha256": "712a5c9b9ac27d90255cae639176cf46dca357f5b449323d539c3203bc715072",
+      "id": 1155,
+      "field": "CostMedals",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100001,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100002,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100003,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100004,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100005,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100006,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100101,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100101,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100102,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100102,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100103,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100103,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100104,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100104,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100105,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100105,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100106,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100106,
+      "field": "CostSteel",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100201,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100201,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100201,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100202,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100202,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100202,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100203,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100203,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100203,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100204,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100204,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100204,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100205,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100205,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100205,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100206,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100206,
+      "field": "CostSteel",
+      "expected": 30,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100206,
+      "field": "MoveOil",
+      "expected": 3,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100301,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100301,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100302,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100302,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100303,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100303,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100304,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100304,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100305,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100305,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100306,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 100306,
+      "field": "CostSteel",
+      "expected": 45,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101001,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101001,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101001,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101002,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101002,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101002,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101003,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101003,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101003,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101004,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101004,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101004,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101005,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101005,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101005,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101006,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101006,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101006,
+      "field": "MoveOil",
+      "expected": 2,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101101,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101101,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101101,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101102,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101102,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101102,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101103,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101103,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101103,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101104,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101104,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101104,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101105,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101105,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101105,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101106,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101106,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101106,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101201,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101201,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101201,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101202,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101202,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101202,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101203,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101203,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101203,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101204,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101204,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101204,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101205,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101205,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101205,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101206,
+      "field": "CostMoney",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101206,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 101206,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102001,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102001,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102001,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102002,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102002,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102002,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102003,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102003,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102003,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102004,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102004,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102004,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102005,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102005,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102005,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102006,
+      "field": "CostMoney",
+      "expected": 135,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102006,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102006,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102101,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102101,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102101,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102102,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102102,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102102,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102103,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102103,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102103,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102104,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102104,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102104,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102105,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102105,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102105,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102106,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102106,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102106,
+      "field": "MoveOil",
+      "expected": 5,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102201,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102201,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102201,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102202,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102202,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102202,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102203,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102203,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102203,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102204,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102204,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102204,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102205,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102205,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102205,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102206,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102206,
+      "field": "CostSteel",
+      "expected": 145,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102206,
+      "field": "MoveOil",
+      "expected": 7,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102301,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102301,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102301,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102302,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102302,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102302,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102303,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102303,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102303,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102304,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102304,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102304,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102305,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102305,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102305,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102306,
+      "field": "CostMoney",
+      "expected": 350,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102306,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 102306,
+      "field": "MoveOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103001,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103001,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103001,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103002,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103002,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103002,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103003,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103003,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103003,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103004,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103004,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103004,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103005,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103005,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103005,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103006,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103006,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103006,
+      "field": "MoveOil",
+      "expected": 4,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103101,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103101,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103101,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103102,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103102,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103102,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103103,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103103,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103103,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103104,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103104,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103104,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103105,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103105,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103105,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103106,
+      "field": "CostMoney",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103106,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103106,
+      "field": "MoveOil",
+      "expected": 6,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103201,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103201,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103201,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103202,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103202,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103202,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103203,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103203,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103203,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103204,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103204,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103204,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103205,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103205,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103205,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103206,
+      "field": "CostMoney",
+      "expected": 400,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103206,
+      "field": "CostSteel",
+      "expected": 280,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103206,
+      "field": "MoveOil",
+      "expected": 9,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103301,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103301,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103301,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103302,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103302,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103302,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103303,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103303,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103303,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103304,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103304,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103304,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103305,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103305,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103305,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103306,
+      "field": "CostMoney",
+      "expected": 550,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103306,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 103306,
+      "field": "MoveOil",
+      "expected": 12,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104001,
+      "field": "CostMoney",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104001,
+      "field": "CostSteel",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104002,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104002,
+      "field": "CostSteel",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104003,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104003,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104004,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104004,
+      "field": "CostSteel",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104005,
+      "field": "CostMoney",
+      "expected": 140,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104005,
+      "field": "CostSteel",
+      "expected": 140,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104101,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104101,
+      "field": "CostSteel",
+      "expected": 140,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104102,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104102,
+      "field": "CostSteel",
+      "expected": 160,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104103,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104103,
+      "field": "CostSteel",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104104,
+      "field": "CostMoney",
+      "expected": 140,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104104,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104105,
+      "field": "CostMoney",
+      "expected": 160,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104105,
+      "field": "CostSteel",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104201,
+      "field": "CostMoney",
+      "expected": 60,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104201,
+      "field": "CostSteel",
+      "expected": 160,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104202,
+      "field": "CostMoney",
+      "expected": 80,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104202,
+      "field": "CostSteel",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104203,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104203,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104204,
+      "field": "CostMoney",
+      "expected": 120,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104204,
+      "field": "CostSteel",
+      "expected": 220,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104205,
+      "field": "CostMoney",
+      "expected": 140,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104205,
+      "field": "CostSteel",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104301,
+      "field": "CostMoney",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104301,
+      "field": "CostSteel",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104302,
+      "field": "CostMoney",
+      "expected": 70,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104302,
+      "field": "CostSteel",
+      "expected": 70,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104303,
+      "field": "CostMoney",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104303,
+      "field": "CostSteel",
+      "expected": 90,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104304,
+      "field": "CostMoney",
+      "expected": 110,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104304,
+      "field": "CostSteel",
+      "expected": 110,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104305,
+      "field": "CostMoney",
+      "expected": 130,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 104305,
+      "field": "CostSteel",
+      "expected": 130,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105001,
+      "field": "CostMoney",
+      "expected": 75,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105001,
+      "field": "CostOil",
+      "expected": 10,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105101,
+      "field": "CostMoney",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105101,
+      "field": "CostOil",
+      "expected": 20,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105201,
+      "field": "CostMoney",
+      "expected": 160,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105201,
+      "field": "CostOil",
+      "expected": 50,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105301,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105301,
+      "field": "CostOil",
+      "expected": 40,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105302,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105302,
+      "field": "CostOil",
+      "expected": 40,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105303,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105303,
+      "field": "CostOil",
+      "expected": 40,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105304,
+      "field": "CostMoney",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 105304,
+      "field": "CostOil",
+      "expected": 40,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106001,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106001,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106002,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106002,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106003,
+      "field": "CostMoney",
+      "expected": 180,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106003,
+      "field": "CostSteel",
+      "expected": 100,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106101,
+      "field": "CostMoney",
+      "expected": 210,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106101,
+      "field": "CostSteel",
+      "expected": 125,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106102,
+      "field": "CostMoney",
+      "expected": 210,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106102,
+      "field": "CostSteel",
+      "expected": 125,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106103,
+      "field": "CostMoney",
+      "expected": 210,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106103,
+      "field": "CostSteel",
+      "expected": 125,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106201,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106201,
+      "field": "CostSteel",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106202,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106202,
+      "field": "CostSteel",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106203,
+      "field": "CostMoney",
+      "expected": 240,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 106203,
+      "field": "CostSteel",
+      "expected": 150,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107001,
+      "field": "CostMoney",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107001,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107002,
+      "field": "CostMoney",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107002,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107003,
+      "field": "CostMoney",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107003,
+      "field": "CostSteel",
+      "expected": 200,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107101,
+      "field": "CostMoney",
+      "expected": 380,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107101,
+      "field": "CostSteel",
+      "expected": 250,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107102,
+      "field": "CostMoney",
+      "expected": 380,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107102,
+      "field": "CostSteel",
+      "expected": 250,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107103,
+      "field": "CostMoney",
+      "expected": 380,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107103,
+      "field": "CostSteel",
+      "expected": 250,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107201,
+      "field": "CostMoney",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107201,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107202,
+      "field": "CostMoney",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107202,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107203,
+      "field": "CostMoney",
+      "expected": 460,
+      "value": 0
+    },
+    {
+      "type": "settings_numbers",
+      "path": "assets/data/ArmySettings.json",
+      "expected_sha256": "931618a9a59fb550c73e1ab23bdaf4f07b6fa9a163479df49a2e951fd81698b4",
+      "id": 107203,
+      "field": "CostSteel",
+      "expected": 300,
+      "value": 0
+    }
+  ]
+}

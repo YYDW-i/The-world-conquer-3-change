@@ -1,5 +1,7 @@
 # 第一里程碑交付报告
 
+此为第一阶段历史报告，能力范围以 [第二阶段报告](10_PHASE2_CITY_RESOURCES.md) 和 [当前支持状态](06_SUPPORTED_FEATURES.md) 为准。
+
 2026-10-22，项目路径 `D:\The world conquer`。
 
 ## 实际完成

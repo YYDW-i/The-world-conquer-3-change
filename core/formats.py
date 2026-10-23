@@ -53,6 +53,23 @@ class LanguageTable:
             "key": key, "offset": field.start, "old_length": field.end - field.start,
             "new_length": len(replacement), "before": expected, "after": value}
 
+    def add_city_label(self, ident, value):
+        if type(ident) is not int or not 18000 <= ident <= 32000:
+            raise ValueError("新增城市名称编号限 18000–32000")
+        key = "city_cityname_" + str(ident)
+        if key in self.fields:
+            raise ValueError("新增城市名称编号已存在或补丁已应用")
+        if not isinstance(value, str) or not 1 <= len(value) <= 24 or any(c in value for c in "\r\n\x00[]%=;"):
+            raise ValueError("城市名称须为 1–24 字符且不含控制符")
+        supported = set(self.fields.get("city_char", TextField("", "", 0, 0)).value) | {" "}
+        supported |= set("".join(v.value for k, v in self.fields.items() if k.startswith("city_cityname_")))
+        if set(value) - supported:
+            raise ValueError("城市名称含原版城市字库未验证的字形")
+        newline = b"\r\r\n" if b"\r\r\n" in self.raw else b"\r\n"
+        addition = newline + key.encode("ascii") + b"=" + value.encode("utf-8") + newline
+        return self.raw + addition, {"kind": "city_label", "key": key, "offset": len(self.raw), "old_length": 0,
+                                     "new_length": len(addition), "before": None, "after": value}
+
 
 @dataclass(frozen=True)
 class BinaryView:
@@ -90,4 +107,4 @@ class WorldGrid(BinaryView):
     def summary(self):
         return {"magic": "YSAE", "version_word": 1, "width_word": self.width, "height_word": self.height,
                 "record_count": self.width * self.height, "stride": 12,
-                "length_equation_valid": True, "semantic_status": "结构一致性已验证；地形语义、地理坐标和排列方向研究中"}
+                "length_equation_valid": True, "semantic_status": "原生加载与格子坐标已确认；地形首字节 1 为海，其余未知字节只读"}

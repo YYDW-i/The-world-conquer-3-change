@@ -1,5 +1,7 @@
 # 构建、签名与雷电测试
 
+第二阶段示例为 `mods/city_lab/mod.json`，输出 `output/signed/city_lab.apk`；以下第一阶段命令中的配置路径可换为该路径。新增检查 `python scripts/scenarios.py` 与 `python scripts/gui_phase2_test.py`。第二阶段核心回归 23 项通过，包含 297 BTL 精确分段、37 表加密回写、177 条剧本摘要、城市与未知字节保留、资源边界、普通将领筛选和数值白名单。游戏中新开 1939 已实际显示城市 MOD01、三级工厂/机场和三种资源各 9999。
+
 ## 构建路径
 
 本里程碑只修改 `assets/`。直接保留原版 Manifest、DEX、SO、resources.arsc 和所有未改条目的内容，重新写入 ZIP，去掉旧签名条目，再对齐和签名。这样避免不必要的 Android 资源重编译差异。Apktool 已成功实际解码；当前构建不依赖 Apktool 重建，也未宣称已验证完整资源重编译。

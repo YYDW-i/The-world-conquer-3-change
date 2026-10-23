@@ -1,0 +1,84 @@
+{
+  "phase": 2,
+  "original_sha256": "5811e1192a826c15d35828a29beb14261718f7405528b7a11807c4cd5f7674a1",
+  "native_library": "lib/arm64-v8a/libeasytech.so",
+  "native_sha256": "b0d71b4bfb55e813c08e1ba56459b2f68bff6e5530a73093fdc14963e5ff7001",
+  "btl": {
+    "reader": "0x191600",
+    "writer": "0x1905b4",
+    "header_size": 116,
+    "country_stride": 116,
+    "building_stride": 20,
+    "unit_stride": 28,
+    "samples": 297,
+    "all_segment_lengths_valid": true,
+    "unchanged_roundtrip_identical": true,
+    "building_reader": "0x229160",
+    "building_writer": "0x228fac",
+    "country_initializer": "0x2315a4",
+    "resource_offsets": {
+      "money": 8,
+      "steel": 12,
+      "oil": 16
+    },
+    "resource_limits": [
+      0,
+      9999
+    ]
+  },
+  "world": {
+    "loader": "0x198970",
+    "index_lookup": "0x1992c8",
+    "position": "0x1990a0",
+    "width": 134,
+    "height": 48,
+    "stride": 12,
+    "odd_column_offset": 32,
+    "city_examples": {
+      "chongqing": [
+        63,
+        20
+      ],
+      "wuhan": [
+        66,
+        21
+      ],
+      "beijing": [
+        68,
+        15
+      ]
+    }
+  },
+  "settings": {
+    "reader": "0x2d3848",
+    "decryptor": "0x2d32d4",
+    "format": "MD5(plaintext+suffix4) / uint32LE plaintextLength / AES256CBC-PKCS7",
+    "samples": 37,
+    "all_length_md5_verified": true,
+    "all_actual_reencrypt_identical": true,
+    "constants_committed": false
+  },
+  "recruitment": {
+    "eligible_count": 152,
+    "filter": "Type=1, SchoolId>0, exclude all PaySettings CommanderId/CommanderId2",
+    "writable_fields": [
+      "CostMedals"
+    ],
+    "unlock_rules_modified": false
+  },
+  "unknown_sections_preserved": true,
+  "true_infinite_resources_implemented": false,
+  "evidence_document": "docs/10_PHASE2_CITY_RESOURCES.md",
+  "runtime_city_screenshot": "output/screenshots/phase2-china1.png",
+  "battle_catalog": {
+    "path": "assets/ch_battle.bin",
+    "entries": 177,
+    "entry_stride": 24,
+    "header_size": 20,
+    "all_original_md5_verified": true,
+    "header_digest_verified": true,
+    "writer": "0x172e28",
+    "checker": "0x1734e0",
+    "source_checks_disabled": false
+  }
+}

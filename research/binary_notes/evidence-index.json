@@ -240,24 +240,30 @@
     "record_count": 6432,
     "stride": 12,
     "length_equation_valid": true,
-    "semantic_status": "结构一致性已验证；地形语义、地理坐标和排列方向研究中"
+    "semantic_status": "原生加载、索引与画面位置已确认；其余未知地形字段只读"
   },
   "btl": {
     "version_offset": 0,
     "type": "uint32 little-endian",
     "observed_value": 3,
     "sample_count": 297,
-    "write_supported": false
+    "write_supported": true,
+    "header_size": 116,
+    "country_stride": 116,
+    "building_stride": 20
   },
   "opaque_json": {
     "sample_count": 37,
     "length_equation_match_count": 37,
-    "encryption_algorithm": "未确认",
-    "write_supported": false
+    "encryption_algorithm": "AES256CBC / PKCS7 / MD5(plaintext+suffix4)",
+    "write_supported": true,
+    "scope": "仅三张设置表的已确认字段白名单"
   },
   "warnings": [
-    "城市语言键后缀不是已确认的BTL城市ID",
-    "world记录的列/行只是文件顺序分组",
-    "两个未发现布局直接引用的文本键已从白名单移除"
-  ]
+    "未知字段保持只读",
+    "普通军校将领须排除所有商品表引用",
+    "有限初始资源 9999 和全局单位零成本不是真正无限"
+  ],
+  "phase": 2,
+  "phase2_evidence": "research/binary_notes/phase2-evidence.json"
 }
